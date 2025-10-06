@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="utf-8">
+  <title>Câu 14 - Student</title>
+</head>
+<body>
+  <script>
+    function Student(name, numberID, gender) {
+      this.Name = name;
+      this.NumberID = numberID;
+      this.Gender = gender;
+
+      this.inThongTin = function() {
+        document.write("Tên: " + this.Name + "<br>");
+        document.write("Mã số: " + this.NumberID + "<br>");
+        document.write("Giới tính: " + this.Gender + "<br>");
+      }
+    }
+
+    var st = new Student("Nguyen Van A", "12345", "Nam");
+
+    st.inThongTin();
+  </script>
+</body>
+</html>

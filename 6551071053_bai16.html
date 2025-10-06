@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="utf-8">
+  <title>Bài 16 - Hình Trụ</title>
+</head>
+<body>
+  <script>
+    function HinhTru(h, r){
+      this.height = h;
+      this.radius = r;
+      this.TinhDienTichToanPhan = function(){
+        return 2 * Math.PI * this.radius * this.radius + 2 * Math.PI * this.radius * this.height;
+      }
+    }
+
+    var ht = new HinhTru(15, 10); // height = 15, radius = 10
+
+    document.write("<h2>Diện tích toàn phần hình trụ: " + ht.TinhDienTichToanPhan().toFixed(2) + "</h2>");
+
+    ht.height = 30;
+    document.write("<h2>Diện tích toàn phần sau khi height = 30: " + ht.TinhDienTichToanPhan().toFixed(2) + "</h2>");
+  </script>
+</body>
+</html>
